@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BIO 10 · Lecture 8 Mastery: Evolution</title>
+<style>
+:root{--bg:#f5f6fb;--card:#fff;--ink:#161a2e;--mut:#5b6280;--line:#dde0ee;--blue:#2b4acb;--mag:#bf1b62;--ok:#13795b;--okbg:#e2f5ee;--badbg:#fde8f0;--hl:#eef1ff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#10121b;--card:#181b28;--ink:#e8eaf6;--mut:#99a0c2;--line:#2b3048;--blue:#8ea2ff;--mag:#ff7aa9;--ok:#4fd1a0;--okbg:#12342a;--badbg:#3a1827;--hl:#1e2342}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:22px 18px 8px;max-width:760px;margin:auto}
+h1{font:700 1.7rem/1.2 Georgia,serif;margin:0 0 4px}header p{margin:0;color:var(--mut);font-size:.92rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px 18px;max-width:100%}
+nav button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 13px;font:inherit;font-size:.85rem;cursor:pointer}
+nav button.on{background:var(--blue);border-color:var(--blue);color:#fff}nav button.done::after{content:" ✓"}
+main{max-width:760px;margin:auto;padding:14px 18px 60px}
+h2{font:700 1.4rem/1.25 Georgia,serif;margin:6px 0 12px}
+ul.n{padding:0;list-style:none;margin:0 0 14px}
+ul.n li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:8px;padding:9px 13px;margin-bottom:8px}
+b{color:var(--mag)}
+.hook{background:var(--hl);border-radius:10px;padding:12px 14px;margin:14px 0 22px}
+table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--hl)}
+.w{overflow-x:auto;margin-bottom:14px}
+h3{font:700 1.1rem Georgia,serif;margin:22px 0 4px}.sub{color:var(--mut);font-size:.88rem;margin:0 0 10px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.q p{margin:0 0 8px}.q .r{display:flex;gap:6px;flex-wrap:wrap}
+input{flex:1;min-width:140px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px 10px;font:inherit}
+input:focus,button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.b{border:0;background:var(--blue);color:#fff;border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer}
+.b.g{background:transparent;color:var(--mut);border:1px solid var(--line)}
+.f{margin-top:7px;font-size:.9rem;min-height:1px}.q.ok{background:var(--okbg);border-color:var(--ok)}.q.bad{background:var(--badbg)}
+.f.ok{color:var(--ok)}.f.no{color:var(--mag)}
+.sum{background:var(--hl);border-radius:10px;padding:14px;margin-top:14px}.sum ul{margin:6px 0 0;padding-left:20px}
+@media (prefers-reduced-motion:no-preference){.q{transition:background .2s}}
+.o{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}.o.ok{background:var(--okbg);border-color:var(--ok)}.o.no{background:var(--badbg);border-color:var(--mag)}.ex{font-size:.9rem;color:var(--mut);margin-top:6px}
+</style></head><body>
+<header><h1>BIO 10 · Lecture 8: Evolution</h1><p>Darwin, natural selection, speciation, microevolution, extinction. Read a chunk, then answer its quiz by typing (sets of 10). Finish with the combined quiz and situational MC.</p></header>
+<nav id="nav" aria-label="Chunks"></nav><main id="m"></main>
+<script>
+const C=[
+{t:"1 · Evolution & Darwin",n:[
+"<b>Evolution</b>: a change in the genetic composition of a population over time; a change in the frequency of certain <b>alleles</b>. On a larger scale, it refers to the gradual appearance of all <b>biological diversity</b>.",
+"<b>Charles Darwin</b> presented evidence that many modern organisms descended from ancestral species that were different.",
+"<b>Voyage of the <i>Beagle</i></b>: five-year trip around the world starting in <b>1831</b>, when Darwin was <b>22</b>. As ship’s <b>naturalist</b> he collected thousands of plant and animal specimens on shore and made important observations.",
+"<b>Natural selection idea</b>: after reading a paper by <b>Thomas Malthus</b> (human populations increase faster than limited food resources), Darwin connected natural selection to the ability of populations to <b>overreproduce</b>."],
+h:"Evolution = change in allele frequencies in a population over time. Darwin: Beagle voyage (1831, age 22) + Malthus’s idea about overreproduction led to natural selection.",
+q:[["Change in the genetic composition of a population over time","evolution"],["Evolution is a change in the frequency of certain ___","alleles|allele"],["On a larger scale, evolution refers to the gradual appearance of all this","biological diversity"],["Scientist who presented evidence that modern organisms descended from different ancestral species","darwin|charles darwin"],["Ship on which Darwin took a five-year trip around the world","beagle|hms beagle"],["Year Darwin started his voyage","1831"],["Darwin’s age when the voyage began","22"],["Darwin’s role aboard the ship, collecting specimens on shore","naturalist|ship’s naturalist"],["Author of the paper on populations growing faster than food resources (Thomas ___)","malthus"],["Ability of populations to produce more offspring than resources can support","overreproduce|overreproduction|over-reproduce"]]},
+{t:"2 · Natural selection",n:[
+"Natural selection can increase the <b>adaptation</b> of an organism to its environment. Photos: <b>flower mantid</b> in <b>Malaysia</b> and <b>stick mantid</b> in <b>Africa</b>.",
+"When an environment changes, or individuals move to a new one, natural selection may result in adaptation to the new conditions. Sometimes this results in a <b>new species</b>.",
+"<b>Individuals do not evolve; populations evolve.</b> Evolution is measured as changes in the relative proportions of <b>heritable variations</b> in a population over several generations.",
+"Natural selection works only on <b>heritable traits</b>. <b>Acquired traits</b> are not heritable and are not subject to natural selection."],
+h:"Selection acts on populations, not individuals, and only on heritable traits. Acquired traits are not passed on.",
+q:[["Natural selection can increase this fit of an organism to its environment","adaptation"],["Country where the flower mantid in the photo is found","malaysia"],["Continent where the stick mantid in the photo is found","africa"],["Sometimes adaptation to new conditions results in a new ___","species"],["Individuals do not evolve; these evolve","populations|population"],["Evolution is measured as changes in proportions of these kinds of variations","heritable|heritable variations"],["Natural selection can only work on these kinds of traits","heritable|heritable traits"],["Traits that are not heritable and not subject to natural selection","acquired traits|acquired"]]},
+{t:"3 · Evidence for evolution",n:[
+"Main premise of evolutionary theory: the living world is always <b>changing</b>. The fossil record shows perpetual change in form and diversity over the last <b>700 million years</b>.",
+"<b>Fossils</b>: remnants of past life preserved in the earth. Complete remains = insects in <b>amber</b>. Petrified skeletal parts infiltrated with <b>silica</b> or other minerals. Traces = <b>molds, casts, impressions, trackways</b>, fossilized excrement.",
+"<b>Evolutionary trends</b>: horses from the <b>Eocene</b> epoch (<b>57.8 MYA</b>) to the present. Body size <b>increasing</b>; foot structure = <b>fewer toes</b>; tooth structure = <b>larger grinding surface</b>.",
+"<b>Common descent</b>: Darwin proposed all organisms descended from a <b>single ancestral form</b>. Life history is a branching tree called a <b>phylogeny</b>.",
+"<b>Ontogeny & phylogeny</b>: embryo comparison of fish, salamander, tortoise, chick, hog, calf, rabbit and human at three stages (very similar early on)."],
+h:"Fossils (amber, petrified, traces) show change over 700 million years. Horse trends: bigger, fewer toes, larger grinding teeth. All life = one branching tree (phylogeny).",
+q:[["Main premise of evolutionary theory: the living world is always ___","changing"],["Number of million years of change seen in the fossil record","700"],["Remnants of past life preserved in the earth","fossils|fossil"],["Material in which complete remains of insects are preserved","amber"],["Petrified skeletal parts are infiltrated with this or other minerals","silica"],["Fossil trace: molds, casts, impressions, fossilized excrement and ___","trackways|trackway"],["Epoch where the studied horse evolution trend begins","eocene"],["MYA of the Eocene epoch in the horse slide","57.8"],["Horse body size trend","increasing"],["Horse foot structure trend","fewer toes"],["Horse tooth structure trend","larger grinding surface"],["Darwin proposed all organisms descended from a single ___ form","ancestral"],["Branching tree showing life history","phylogeny"],["Term paired with phylogeny in the embryo slide (development of an individual)","ontogeny"]]},
+{t:"4 · Speciation",n:[
+"<b>Speciation</b>: formation of new species. Defining a species is difficult: descent from a common ancestral population, ability to interbreed, maintenance of genotypic and phenotypic <b>cohesion</b>; <b>reproductive barriers</b> prevent interbreeding.",
+"<b>Allopatric</b> (“another land”): populations occupy separate geographic areas; could interbreed if brought together; over time reproductive barriers may evolve. Arises by <b>vicariant speciation</b> (climate or geological change fragments the habitat into impenetrable barriers) or <b>founder events</b> (a few individuals disperse to a distant place with none of their species).",
+"<b>Sympatric</b> (“same land”): speciation in one geographic area, e.g., a <b>lake</b>. Individuals specialize on a food type, shelter or part of the lake; eventually reproductive barriers evolve.",
+"<b>Parapatric</b>: geographically intermediate between allopatric and sympatric. Ranges are primarily allopatric but make contact along a <b>borderline</b> neither species successfully crosses."],
+h:"Allopatric = apart (vicariant or founder). Sympatric = same place, specialize. Parapatric = in between, meeting at a border.",
+q:[["Formation of new species","speciation"],["Barriers that prevent species from interbreeding","reproductive barriers|reproductive"],["Species definition: maintenance of genotypic and phenotypic ___","cohesion"],["Species definition: descent from a common ___ population","ancestral|common ancestral"],["Speciation (“another land”) in separate geographic areas","allopatric"],["Allopatric populations could ___ if brought together","interbreed"],["Allopatric speciation started when climate or geology fragments a habitat","vicariant speciation|vicariant"],["Event where a few individuals disperse to a distant place with no others of their species","founder events|founder event|founder"],["Speciation (“same land”) in one geographic area","sympatric"],["Example area where sympatric speciation occurs","lake"],["In sympatric speciation, eventually these barriers evolve","reproductive barriers|reproductive"],["Speciation intermediate between allopatric and sympatric","parapatric"],["Parapatric ranges contact along this line that neither species crosses","borderline|border"]]},
+{t:"5 · Adaptive radiation",n:[
+"<b>Adaptive radiation</b>: production of ecologically diverse species from a <b>common ancestral stock</b>. Common in <b>lakes and islands</b>, sources of new evolutionary opportunities.",
+"<b>Archipelagoes</b> increase opportunities for both <b>founder events</b> and <b>ecological diversification</b>: the entire archipelago is isolated from the continent, and each island is geographically isolated from the others. Example: <b>Galápagos Islands</b>.",
+"Finch figure: tree finches have <b>grasping bills</b>; ground finches have <b>crushing bills</b>; also probing bills and a parrotlike bill; diets include insects, seeds, fruit and cactus."],
+h:"One ancestor, many ecological niches: adaptive radiation, best on islands and lakes (Galápagos).",
+q:[["Production of ecologically diverse species from a common ancestral stock","adaptive radiation"],["Adaptive radiation is common in lakes and these","islands"],["Archipelagoes increase founder events and this kind of diversification","ecological"],["Example archipelago in the lecture","galápagos|galapagos|galapagos islands"],["The entire archipelago is isolated from this","continent|the continent"],["Each island is ___ isolated from the others","geographically|geographic"],["Bill type labeled for ground finches in the figure","crushing|crushing bills"],["Bill type labeled for tree finches in the figure","grasping|grasping bills"]]},
+{t:"6 · Microevolution & variation",n:[
+"<b>Microevolution</b>: evolutionary changes in the frequency of <b>alleles</b> in a population. <b>Polymorphism</b>: different allelic forms of a gene in a population. If only one allele exists, everyone is homozygous and the allele is <b>fixed</b>. All alleles of all genes of all members form the <b>gene pool</b>.",
+"Natural selection acts on variation already present. Two processes provide variation: <b>mutation</b> and <b>sexual recombination</b>.",
+"<b>Mutations</b>: changes in the nucleotide sequence of DNA; new genes or alleles result only from mutations.",
+"<b>Point mutation</b>: change in a single base pair. Often harmless: much DNA does not code for protein, and the genetic code is <b>redundant</b> (CGU, CGA, CGC, CGG all code for <b>arginine</b>). Occasionally significant: <b>sickle cell disease</b>.",
+"Beneficial mutations are very <b>rare</b>; mutations that alter gene number or sequence are almost always <b>harmful</b>."],
+h:"Variation comes from mutation and sexual recombination. Point mutations are often harmless (redundant code), but beneficial ones are rare.",
+q:[["Evolutionary changes in the frequency of alleles in a population","microevolution"],["Occurrence of different allelic forms of a gene in a population","polymorphism"],["When only one allele exists in a population, it is ___ in the population","fixed"],["All alleles of all genes of all members of a population","gene pool"],["Two processes giving variation: mutation and ___","sexual recombination"],["Only source of new genes or alleles","mutations|mutation"],["Mutations are changes in the ___ sequence of DNA","nucleotide"],["Change in a single base pair","point mutation"],["Point mutations are often harmless because the genetic code is ___","redundant"],["Amino acid coded by CGU, CGA, CGC and CGG","arginine"],["Disease given as a significant point mutation example","sickle cell disease|sickle cell"],["Beneficial mutations are very ___","rare"],["Mutations that alter gene number or sequence are almost always","harmful"]]},
+{t:"7 · Macroevolution & extinction",n:[
+"<b>Macroevolution</b>: grand-scale events: evolution of new structures and major trends in the fossil record.",
+"<b>Gould’s tiers of time</b> (Stephen Jay Gould): tens to thousands of years = <b>population genetic processes</b>; millions of years = <b>speciation and extinction</b> measured and compared; tens to hundreds of millions of years = episodic <b>mass extinctions</b>.",
+"A species has two fates: become <b>extinct</b> or give rise to <b>new species</b>. Lineages with high speciation and <b>low extinction</b> produce the greatest diversity.",
+"<b>Mass extinctions</b>: episodic events where many species go extinct at once. <b>Permian</b> (<b>225 MYA</b>): half the families of shallow-water marine invertebrates and <b>90%</b> of marine invertebrate species. <b>Cretaceous</b> (<b>65 MYA</b>): end of the <b>dinosaurs</b>.",
+"<b>Alvarez hypothesis</b>: asteroid bombardment sends debris into the atmosphere, altering climate. Evidence sought: <b>craters</b> and atypical <b>iridium</b> concentrations. Graph labels: Cambrian “explosion”, Ordovician, Devonian, Permian, Triassic, Cretaceous extinctions."],
+h:"Three time tiers: thousands of years (genes), millions (speciation/extinction), hundreds of millions (mass extinctions). Permian = 225 MYA, Cretaceous = 65 MYA (Alvarez: asteroid, craters, iridium).",
+q:[["Evolution at grand scale, including new structures and fossil record trends","macroevolution"],["Stephen Jay ___ recognized three tiers of time","gould"],["Gould’s tier of tens to thousands of years","population genetic processes"],["Gould’s tier of millions of years","speciation and extinction"],["Gould’s tier of tens to hundreds of millions of years","mass extinctions|episodic mass extinctions"],["A species either becomes extinct or gives rise to this","new species"],["Lineages with high speciation and ___ extinction produce the most diversity","low"],["Episodic events where many species go extinct at the same time","mass extinctions|mass extinction"],["Permian extinction, in MYA","225"],["Percent of marine invertebrate species lost in the Permian extinction","90|90%"],["Cretaceous extinction, in MYA","65"],["Group whose end was marked by the Cretaceous extinction","dinosaurs"],["Hypothesis that asteroid bombardment altered climate","alvarez|alvarez hypothesis"],["Atypical concentrations of this element are evidence for the asteroid hypothesis","iridium"],["Event labeled at the start of the marine families graph","cambrian explosion|cambrian"]]}
+];
+const MC=[
+["A beetle lifts heavy loads all its life and develops huge muscles. A student says natural selection will favor this trait in its offspring. What is the best response?",["Correct, any trait can be selected","Wrong: acquired traits are not heritable, so natural selection cannot work on them","Correct, but only for muscles","Wrong: only populations with polymorphism evolve"],1,"Natural selection works only on heritable traits. Acquired traits are not heritable. Muscle gained by use is acquired."],
+["A student writes, “This finch evolved a bigger beak during its lifetime.” What is the correction?",["Individuals do not evolve; populations evolve across generations","Finches never evolve","Only the beak’s DNA evolves","Evolution happens within a single generation"],0,"Individuals do not evolve; populations do. Evolution is measured as changes in proportions of heritable variations over several generations."],
+["A new river forms and splits a squirrel habitat. The groups cannot cross it, and over time can no longer interbreed. Which speciation type is this?",["Sympatric","Parapatric","Allopatric (vicariant)","Adaptive radiation only"],2,"Geological change fragmenting a habitat = vicariant, a type of allopatric speciation. Sympatric happens in one area; parapatric meets at a border."],
+["A few birds are blown to a distant island where none of their species exists. Their descendants become a new species. Which event started this?",["Founder event","Mass extinction","Polymorphism","Gene pool fixation"],0,"A small number dispersing to a distant place with no others of their species = founder event (allopatric)."],
+["Fish in one lake split into groups that specialize on different foods and parts of the lake, and eventually stop interbreeding. Which type is this?",["Allopatric","Sympatric","Parapatric","Vicariant"],1,"Same geographic area (a lake) with specialization = sympatric. Allopatric and vicariant need geographic separation."],
+["Two species have mostly separate ranges but touch along a borderline neither crosses. What kind of speciation is this?",["Allopatric","Sympatric","Parapatric","Founder"],2,"Ranges primarily allopatric with contact along a borderline = parapatric, intermediate between allopatric and sympatric."],
+["An ancestral finch reaches an archipelago and gives rise to species with different bill shapes for different diets. What process is this?",["Mass extinction","Adaptive radiation","Point mutation","Common descent only"],1,"Ecologically diverse species from a common ancestral stock on islands = adaptive radiation (Galápagos example)."],
+["A point mutation changes the codon CGU to CGA, but the protein is unchanged. Why?",["The mutation was beneficial","The genetic code is redundant: both codons code for arginine","DNA does not mutate","Mutations are always harmful"],1,"CGU, CGA, CGC and CGG all code for arginine, so many point mutations are harmless."],
+["A paleontologist finds animal footprints preserved in rock. How is this classified?",["Complete remains in amber","Petrified skeletal part","A trace fossil (trackway)","Not a fossil"],2,"Molds, casts, impressions and trackways are traces of organisms. Amber holds complete remains; petrified parts are skeletal material infiltrated with minerals."],
+["Scientists find a crater and unusual iridium levels at the boundary where dinosaurs disappear. Which idea does this support?",["Gould’s tiers of time","Alvarez hypothesis (asteroid impact)","Vicariant speciation","Sexual recombination"],1,"Asteroid bombardment altering climate is the Alvarez hypothesis; craters and atypical iridium are the evidence sought. The Cretaceous extinction (65 MYA) ended the dinosaurs."]
+];
+const CMP=`<div class="w"><table><tr><th></th><th>Allopatric</th><th>Sympatric</th><th>Parapatric</th></tr><tr><td>Meaning</td><td>“Another land”</td><td>“Same land”</td><td>Between the two</td></tr><tr><td>Where</td><td>Separate geographic areas</td><td>One geographic area (e.g., a lake)</td><td>Ranges mostly separate, touching at a border</td></tr><tr><td>How</td><td>Vicariant or founder event</td><td>Specialize on food, shelter, part of the lake</td><td>Neither crosses the borderline</td></tr></table></div>`;
+const $=s=>document.querySelector(s),nm=s=>s.toLowerCase().replace(/^the /,'').replace(/[^a-z0-9]/g,'');
+function lev(a,b){const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]==b[j-1]?0:1));p=t}}return d[b.length]}
+function ok(inp,acc){const n=nm(inp);if(!n)return false;return acc.split('|').some(a=>{const x=nm(a);return n==x||(x.length>=5&&n.includes(x)&&n.length<=x.length+10)||lev(n,x)<=(x.length>7?2:x.length>4?1:0)})}
+let S={};try{S=JSON.parse(localStorage.getItem('b10l8')||'{}')}catch(e){}
+function save(){try{localStorage.setItem('b10l8',JSON.stringify(S))}catch(e){}}
+function nav(i){const n=$('#nav');n.innerHTML='';[...C.map(c=>c.t),'Combined quiz','Situational MC'].forEach((t,k)=>{const b=document.createElement('button');b.textContent=t;if(k==i)b.className='on';if(S[k]!=null&&S[k]>=0)b.className+=' done';b.onclick=()=>show(k);n.appendChild(b)})}
+function mcq(){const m=$('#m');let r=0,d=0;m.innerHTML=`<h2>Situational multiple choice</h2><p class="sub">4 choices each. Read the explanation even when you are right.</p><p class="sub" id="ms"></p><div id="mq"></div>`;
+MC.forEach(([q,o,a,e],k)=>{const x=document.createElement('div');x.className='q';x.innerHTML=`<p>${k+1}. ${q}</p>`+o.map((t,j)=>`<button class="o">${'ABCD'[j]}. ${t}</button>`).join('')+`<div class="ex"></div>`;
+const bs=x.querySelectorAll('.o');bs.forEach((b,j)=>b.onclick=()=>{if(x.dataset.d)return;x.dataset.d=1;d++;if(j==a)r++;bs[a].classList.add('ok');if(j!=a)b.classList.add('no');x.querySelector('.ex').innerHTML=(j==a?'✅ ':'❌ ')+e;$('#ms').textContent=`Score: ${r}/${d} of ${MC.length}`;if(d==MC.length){S[C.length+1]=Math.max(S[C.length+1]??-1,r);save();nav(C.length+1)}});$('#mq').appendChild(x)})}
+function show(i){nav(i);scrollTo(0,0);const m=$('#m');
+if(i==C.length+1){mcq();return}
+if(i==C.length){m.innerHTML=`<h2>Combined quiz</h2><p class="sub">30 random questions from all chunks. Retry to reshuffle.</p><div id="qz"></div>`;quiz($('#qz'),C.flatMap(c=>c.q).sort(()=>Math.random()-.5).slice(0,30),i,true);return}
+const c=C[i],ps=[];for(let k=0;k<c.q.length;k+=10)ps.push(c.q.slice(k,k+10));
+m.innerHTML=`<h2>${c.t}</h2><ul class="n">${c.n.map(x=>`<li>${x}</li>`).join('')}</ul>${i==3?CMP:''}<div class="hook"><b>Quick recap:</b> ${c.h}</div><p class="sub">Type the term. Small typos are accepted.</p>`+ps.map((_,k)=>`<h3>Quiz: identification${ps.length>1?' · set '+(k+1)+' of '+ps.length:''}</h3><div id="qz${k}"></div>`).join('');
+ps.forEach((p,k)=>quiz($('#qz'+k),p,i,false))}
+function quiz(el,qs,id,fin){let right=0,done=0,miss=[];const sc=document.createElement('p');sc.className='sub';el.appendChild(sc);
+const upd=()=>sc.textContent=`First-try correct: ${right} · answered: ${done}/${qs.length}`;upd();
+qs.forEach(([q,a],k)=>{const d=document.createElement('div');d.className='q';
+d.innerHTML=`<p>${k+1}. ${q}</p><div class="r"><input aria-label="Answer ${k+1}" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="b">Check</button><button class="b g">Show answer</button></div><div class="f" aria-live="polite"></div>`;
+const [inp]=d.getElementsByTagName('input'),[bc,bs]=d.getElementsByTagName('button'),f=d.querySelector('.f');let tries=0,fin2=false;
+const end=(good,txt)=>{fin2=true;done++;inp.disabled=bc.disabled=bs.disabled=true;d.className='q '+(good?'ok':'bad');f.className='f '+(good?'ok':'no');f.textContent=txt;if(good&&tries==0)right++;if(!good||tries>0)miss.push([q,a.split('|')[0]]);upd();if(done==qs.length)fn()};
+const chk=()=>{if(fin2||!inp.value.trim())return;if(ok(inp.value,a))end(true,'Correct: '+a.split('|')[0]);else{tries++;f.className='f no';f.textContent='Not quite. Try again or reveal.'}};
+bc.onclick=chk;inp.onkeydown=e=>{if(e.key=='Enter')chk()};bs.onclick=()=>{if(!fin2){tries++;end(false,'Answer: '+a.split('|')[0])}};el.appendChild(d)});
+function fn(){S[id]=Math.max(S[id]??-1,right);save();nav(id);const s=document.createElement('div');s.className='sum';const pct=Math.round(right/qs.length*100);
+s.innerHTML=`<b>${right}/${qs.length} first-try (${pct}%).</b> ${pct>=90?'Mastered. Move on.':pct>=70?'Solid. Redo the misses below.':'Re-read the chunk, then retry.'}${miss.length?'<ul>'+miss.map(x=>`<li>${x[0]} → <b>${x[1]}</b></li>`).join('')+'</ul>':''}<p><button class="b" id="rt">Retry ${fin?'(reshuffle)':'this quiz'}</button></p>`;
+el.appendChild(s);s.querySelector('#rt').onclick=()=>show(id);s.scrollIntoView({behavior:'smooth',block:'nearest'})}}
+show(0)
+</script></body></html>
